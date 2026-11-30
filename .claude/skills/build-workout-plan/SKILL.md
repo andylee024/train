@@ -13,7 +13,7 @@ The builder. It holds no training rules itself: it loads Andy's principles and a
 3. **Flexibility as a skill:** right-hip IR = left, pain-free · 40 kg OHS clean → 60 kg.
 4. **Strength held:** squat 375–385 single Jan 17 · bench 275 · pull-up +115. 405 is a 2027 goal.
 
-**Athlete:** 6'0", ~189 lb → 184. No BJJ; pickup basketball Sat after jumps. Right hip impingement pattern (box depth, no deep Cossack / loaded 90/90 back-leg, ≥3/10 → out). Left shoulder flares (no barbell overhead above 3/10 → landmine / DB neutral). Wrist and right shoulder healed, monitor. Plyo training age: beginner.
+**Athlete:** 6'0", ~194 lb (Nov 30) → 186 by Jan 30. No BJJ; pickup basketball Sat after jumps. Right hip impingement pattern (box depth, no deep Cossack / loaded 90/90 back-leg, ≥3/10 → out). Left shoulder flares (no barbell overhead above 3/10 → landmine / DB neutral). Wrist and right shoulder healed, monitor. Plyo training age: beginner.
 
 ## The principles (load each before building)
 

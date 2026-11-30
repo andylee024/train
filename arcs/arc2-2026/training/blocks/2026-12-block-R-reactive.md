@@ -37,13 +37,13 @@ Get springy. Most jumping of the year: depth jumps from the best box height, bou
 | **Rep range** | 8s | 6s | 4s | light + **RETEST** |
 | **Sun 2a squat** | 2×8 @ 300 (beat 295 only if the hip is quiet) | 2×6 @ 315 | 2×4 @ 330 | 2×5 @ 275 |
 | **Mon bench / pull-up** | record 8s per rule → 2 back-offs | record 6s per rule | record 4s per rule | 2×5 @ 185 · 2×5 @ +30 |
-| **Tue 2b approach jumps** | 12 | 14 | 15 | 6 + ladder retest |
-| **Tue 3a depth jump** | box test 18→24", 4×3 | best box 4×3 | best box + 3-step run-in 4×3 | 18" 2×3 |
+| **Tue 2b approach jumps** | **10** (re-entry) | 12 | 15 | 6 + ladder retest |
+| **Tue 3a depth jump** | **18" 3×4** (re-entry, Block P dose) | box test 18→24", 4×3 | best box + 3-step run-in 4×3 | 18" 2×3 |
 | **Thu 2b speed squat** | 6×2 @ 225 | 6×2 @ 235 | 6×2 @ 245 | 3×2 @ 225 |
 | **Thu 2a sprints** | 6×20 m + 2 flying 10s | same | 4×20 m + 3 flying 10s | 3×20 m |
 | **Sat 2b dunk ball** | mini ball → volleyball | volleyball | volleyball | volleyball |
 | **Coach** | per DNT wk5–6 (fill when the PDF lands ~Dec 5): heavy clean → Sun 1a · clean + pull → Thu 1a/1b · snatch/light → Tue 1a · overhead → Fri 1a · back squat skipped | | per DNT wk7–8 (~Dec 19) | light |
-| **Notes** | if the W4 ladder retest was flat, open with **1** squat set | standard | **Christmas Fri Dec 25:** U2 off | holiday week, already light; keep Tue + Sat jumps wherever there's a rim, drop the rest without guilt |
+| **Notes** | **Re-entry week (W2–W3 lost to travel): ~55 contacts Tue, no single-leg bounds yet; full Block R dose from W6.** If the W4 ladder retest was flat, open with **1** squat set | standard | **Christmas Fri Dec 25:** U2 off | holiday week, already light; keep Tue + Sat jumps wherever there's a rim, drop the rest without guilt |
 
 **W8 retest:** ladder + hand depth · seated hip IR L/R · Taylor's pose · 90/90 right-knee lift + hip CAR notes · supine overhead · heel-elevated squat · 40 kg OHS · **wall test** for the Jump Drivers dashboard: standing touch, depth-jump touch off 18", approach touch, best of 3 each → `standing_touch_in`, `dj_touch_in`, `approach_touch_in`. (The dashboard's ~55 contacts line is the Block P dose; in Block R ~80–90 on Tue is the plan.)
 

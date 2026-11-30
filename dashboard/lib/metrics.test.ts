@@ -172,6 +172,6 @@ describe("jump drivers", () => {
     assert.equal(scoreFor(strength, 1.2), 0);
     const bodyweight = DRIVERS.find((d) => d.key === "bodyweight");
     assert.ok(bodyweight);
-    assert.equal(scoreFor(bodyweight, 184), 100);
+    assert.equal(scoreFor(bodyweight, 186), 100);
   });
 });

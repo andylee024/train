@@ -83,7 +83,7 @@ export const DRIVERS: DriverConfig[] = [
     measure: "Latest weigh-in",
     unit: "lb",
     floor: 195,
-    target: 184,
+    target: 186,
     weight: 15,
     digits: 1,
     retest: false,

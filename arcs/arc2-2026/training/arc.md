@@ -64,7 +64,7 @@ Strength-dominant, explosive- and reactive-deficient (power clean ÷ squat = 0.6
 - Heavy legs ≥48 h before Tue. Thu light on the legs. Nothing deep or loaded for flexibility within 48 h of Tue/Sat, never the day after heavy work.
 - Right hip + groin: physio-cleared; depth pain-guided (≤ 3/10), box lowered as range comes; pain ≥ 3/10 → movement out. Left knee: no deep squats cold; ≥ 3/10 during a session → no depth jumps. Shoulders: not a current issue.
 - Coach's lifts as written; placement per `principle-dnt-olympic-lifts`; her back squat skipped; never stacked on top of the week.
-- Bodyweight 189 → 184 by W8, slow; no aggressive deficit while jumping.
+- Bodyweight **194 (Nov 30) → 186 by Jan 30** (~0.9 lb/week; reset from 184). Modest deficit, biggest on rest days; protein **~185 g/day** (≈1 g per lb of goal weight), 4 feedings of ~45 g. Weigh in Sunday mornings.
 - ≤ 6 working exercises a session; 60-min core + optional 30-min block 4.
 
 
