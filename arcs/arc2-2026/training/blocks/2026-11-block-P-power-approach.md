@@ -135,6 +135,8 @@ One drill per slot, at your current level. Open with **hip CARs**, 2 slow circle
 | **Dropped** | her back squat · her D3 (Sunday missed) | — | her back squat 80% 5×4 | — |
 | **Notes** | **Sunday missed; week runs as standard from Mon.** No L1 this week — squat wave resumes Sun Nov 15. Her D3 (PC + FS complex, panda pull) is dropped this week; Tue J1 = baseline day. | **Travel Nov 14–29 (London/Vienna), gym access yes, rim not guaranteed:** run the four core days; ladder on whichever day has a rim, or skip and note it; depth jumps only on a proper floor | **Sunday missed → L1 Mon, U1 Tue, J1 Wed.** **Travel continues; Thanksgiving Thu Nov 26:** if Thu is lost, run P1 Fri, skip U2 | back home; half volume everywhere; full retest |
 
+**W4 swap (Nov 30):** her Day 3 (power clean 6×2 · clean DL 105 kg 4×5 · bar dip · back ext) ran Mon L1, and her Day 2 front squat 5×4 + plank moved to Fri P1, because no clean had happened since Nov 23 (W3 lost to travel). Jerk dip stays on U2.
+
 Coach source: `coach-programs/dnt-wk01-02_arc-W01-W02.pdf` (received Nov 8) · `coach-programs/dnt-wk03-04_arc-W03-W04.pdf` (received Nov 22). Power-clean loads use the Nov 16 triple (100 kg × 3 → e1RM ~242): 85% ≈ 200–205, start at 200 and go by bar speed. Next drop (wk5–6) ~Dec 5.
 
 **W1 baseline (fresh, before 2a, at a rim):** climb the ladder from tennis ball — 6 attempts per rung, 2' rest, move up after 2 clean — until you fail; hand depth on the best jump; standing reach once. Mon: seated hip IR L/R (deg, phone protractor) · Taylor's pose (cm). Fri: supine overhead test · heel-elevated squat test · 40 kg OHS. Optional: standing vertical best of 3 + 18" depth jump (My Jump Lab). All → `measurements`.
