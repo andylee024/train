@@ -5,10 +5,11 @@ For any agent that serves Andy's training: the Telegram bot on his phone, Claude
 ## Every day
 
 1. **Find today's session in Linear.** Team **Train**, project **arc2-2026 · Winter Jump** (P-TR-16): the issue whose due date is today (America/Los_Angeles). The week is the current cycle (named `W02`…`W12`); W01 has no cycle. A day can have more than one issue (a session + a one-off like a retest) — serve the session first.
-2. **Serve the issue as written.** Its description is the prescription: context line, warm-up, the table (Slot · Exercise · Sets × reps · e1RM · % · Working), rules, Log line. Order is fixed: coach's Olympic lift → jumps and sprints → loaded work → accessories. Slots 1–3 are the 60-minute core; slot 4 only if he has the extra 30. Coach rows that say "per DNT" mean her next drop hasn't landed: say so, don't invent loads.
-3. **No issue for today** (rest day, or the week moved): check the nearest open issue in the current cycle and ask whether he's doing it today. Only if Linear is unreachable, fall back to the block file in `arcs/<arc>/training/blocks/` (§1 the fixed week, §2 this week's column; `W = floor((today − arc start) / 7) + 1`).
-4. **Apply the rules before you serve it** (`arcs/<arc>/training/arc.md` → Agent rules, and the block's Rules section): hip ≥ 3/10 → that position out for the week; shoulder ≥ 3/10 → no barbell overhead, landmine instead; knee ≥ 3/10 → no depth jumps; week shrinking → keep Tue, Sun, Mon, Thu in that order. Say what you changed and why. Never change the plan files.
-5. **When he finishes, run the `session-closeout` skill.**
+2. **Warm-up lives in TR-408** (the *Warm-up* reference ticket, never closed). Workout tickets don't repeat it: they link to it and name the Oly version (clean / snatch / jerk / none) plus any day-specific note.
+3. **Serve the issue as written.** Its description is the prescription: context line, warm-up, the table (Slot · Exercise · Sets × reps · e1RM · % · Working), rules, Log line. Order is fixed: coach's Olympic lift → jumps and sprints → loaded work → accessories. Slots 1–3 are the 60-minute core; slot 4 only if he has the extra 30. Coach rows that say "per DNT" mean her next drop hasn't landed: say so, don't invent loads.
+4. **No issue for today** (rest day, or the week moved): check the nearest open issue in the current cycle and ask whether he's doing it today. Only if Linear is unreachable, fall back to the block file in `arcs/<arc>/training/blocks/` (§1 the fixed week, §2 this week's column; `W = floor((today − arc start) / 7) + 1`).
+5. **Apply the rules before you serve it** (`arcs/<arc>/training/arc.md` → Agent rules, and the block's Rules section): hip ≥ 3/10 → that position out for the week; shoulder ≥ 3/10 → no barbell overhead, landmine instead; knee ≥ 3/10 → no depth jumps; week shrinking → keep Tue, Sun, Mon, Thu in that order. Say what you changed and why. Never change the plan files.
+6. **When he finishes, run the `session-closeout` skill.**
 
 ## After the workout
 

@@ -345,7 +345,7 @@ export const TODO: Record<DriverKey, Partial<Record<DriverNow["drivers"][number]
   },
   approach: {
     unmeasured:
-      "First test at the W4 retest (Tue Dec 1): at the wall, best standing touch and best approach touch. The gap is what your approach adds. Until then, keep the 3-step drills.",
+      "First test at the W4 retest (Wed Dec 2): at the wall, best standing touch and best approach touch. The gap is what your approach adds. Until then, keep the 3-step drills.",
     new: "Baseline set at the retest. The next retest shows the trend; keep the 3-step drills and filmed technique jumps.",
     improving: "Keep the 3-step drills and filmed technique jumps.",
     flat: "More approach practice before max jumps: 6 filmed 3-step drills, cueing a long, low penultimate step and a quick last step. Compare the video week to week.",

@@ -287,7 +287,7 @@ function TouchRetests({ weeks }: { weeks: DriverWeek[] }) {
     return [{ date: week.approachTestDate, touch: week.approachTouchIn }];
   });
   if (tests.length === 0) {
-    return <p className="jd-none">No touch tested yet. The first reading comes from the W4 retest on Tue Dec 1.</p>;
+    return <p className="jd-none">No touch tested yet. The first reading comes from the W4 retest on Wed Dec 2.</p>;
   }
   const low = Math.min(...tests.map((test) => test.touch), TOUCH_TARGET_IN) - 4;
   return (
