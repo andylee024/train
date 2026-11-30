@@ -12,12 +12,19 @@ Learn the approach and make the strength fast. Jumping is the main lift; the Oly
 
 ---
 
+## Standard warm-up (every session, ~10', from Nov 30)
+Same four steps, same order. Only the Bar step changes with the day's first coach lift.
+1. **Move:** world's greatest stretch 3/side · frog rockers ×10 (back only as far as the right hip stays pinch-free) · air squats ×10; rate the right-hip pinch 0–10 on the last 3. At 3+: 40 s band hip distraction on the right, recheck. At 4+ that day: catch cleans/snatches high (power position), raise squat boxes a notch.
+2. **Activate:** band above the knees: lateral walks 10 steps each way · monster walks 10 forward, 10 back.
+3. **Jump:** pogos 2×10 · vertical jumps ×3, each fast. Jump days add 2 build-up 10 m sprints + 2 sub-max approach jumps; upper days pogos only.
+4. **Bar, speed under the bar** (empty bar, 3 each): **clean** = tall clean → high-hang clean · **snatch** = tall snatch → high-hang snatch · **jerk** = dip and drive → push press → split jerk (Fri, after the overhead opener). Catch at pain-free depth. Cue: meet the bar, don't wait for it. Court-only days skip the bar.
+
 ## §1 The week (fixed)
 
 Core: Sun · Mon · **Tue** · Thu. Bonus: Fri · Sat. Priority when the week shrinks: Tue → Sun → Mon → Thu. Every session = 60-min core (blocks 1–3) + optional 30-min block 4; short on time → block 4 goes, never block 2. **Order everywhere: coach's Olympic lift as written → jumps and sprints → loaded work → accessories.** Heavy legs ≥ 48 h before Tue.
 
 ### Sun · L1 Olympic + Strength
-_Warm-up: lower body + Olympic · knee-to-wall ankle rocks 2×10 · band hip distraction 1' · reverse clamshell 2×15_
+_Warm-up: Move · Activate · Jump · Bar (clean) — see *Standard warm-up*_
 
 | Slot | Exercise | Sets × reps | Rest |
 |---|---|---|---|
@@ -31,7 +38,7 @@ _Warm-up: lower body + Olympic · knee-to-wall ankle rocks 2×10 · band hip dis
 Log: squat top set + RPE + box height · hip 0–10 · **bodyweight → `daily_metrics`**.
 
 ### Mon · U1 Upper + Deep-squat ladder
-_Warm-up: upper body (PVC pass-throughs, swimmers, twisters), band pull-aparts_
+_Warm-up: Move · Activate · Jump (pogos only) · Bar (clean, technique only) — see *Standard warm-up*_
 
 | Slot | Exercise | Sets × reps | Rest |
 |---|---|---|---|
@@ -46,7 +53,7 @@ _Warm-up: upper body (PVC pass-throughs, swimmers, twisters), band pull-aparts_
 Record rule: +10 lb when the last attempt was RPE ≤ 8 · +5 at 8.5–9 · repeat the load after a failed attempt. A missed session doesn't count as a miss: the next week runs its own load. Log top set + RPE.
 
 ### Tue · J1 Max Jump + Reactive — the priority
-_Warm-up (10'): jog 3', leg swings, hip routine, pogos 2×10. **No static stretching.**_
+_Warm-up: Move · Activate · Jump (+ sprints, approach jumps) · Bar (snatch) — see *Standard warm-up*. No static stretching._
 
 | Slot | Exercise | Sets × reps | Rest |
 |---|---|---|---|
@@ -64,7 +71,7 @@ _Warm-up (10'): jog 3', leg swings, hip routine, pogos 2×10. **No static stretc
 8-minute hip routine: 90/90 hip lift · band posterior glide · reverse clamshell · bridge holds · dead bugs. Nothing deep, nothing loaded.
 
 ### Thu · P1 Power + Approach
-_Warm-up: lower body + Olympic, band hip distraction 1', reverse clamshell 2×15. Legs should feel fresh leaving the gym._
+_Warm-up: Move · Activate · Jump (+ sprints) · Bar (clean) — see *Standard warm-up*. Legs should feel fresh leaving the gym._
 
 | Slot | Exercise | Sets × reps | Rest |
 |---|---|---|---|
@@ -89,7 +96,7 @@ _Opener (5'): **overhead**: pec band 1×8 (3 s holds) · lat isolation, low back
 | 3 | **Deep-squat ladder (20')**: hip CARs 2/side, then slots A → D at your current level (see *Deep-squat ladder* below). **2 sets each through W4**; **3–4 from Block R**. Depth pain-guided (≤ 3/10). | | |
 
 ### Sat · J2 Dunk *(bonus)*
-_Warm-up: leg swings, pogos 2×10, hip routine, 4 sub-max approach jumps._
+_Warm-up: Move · Activate · Jump (+ sprints, approach jumps), no bar — see *Standard warm-up*._
 
 | Slot | Exercise | Sets × reps | Rest |
 |---|---|---|---|

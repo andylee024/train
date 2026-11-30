@@ -10,7 +10,7 @@ description: Andy's structure principle. Four core days he reliably trains (Sun/
 ## 1. Session structure (60-min core + optional 30)
 
 ```
-Warm-up   10' — the day's targeted mobility (hip / ankle on leg + jump days, overhead / thoracic on upper days); dynamic only before jumps
+Warm-up   10' — Move · Activate · Jump · Bar: WGS + frog rockers + air squats (right-hip pinch check) → band walks → pogos + vertical jumps → empty-bar speed-under drills for the day's first Oly lift (tall + high-hang clean/snatch, or jerk drills). Dynamic only.
 1a (1b)   Coach Olympic lift(s), as she writes them — opens every session that has one (on Tue, her light lift is the primer)
 2a 2b 2c  Main block: on Tue/Thu/Sat, jumps + sprints first (fresh), then loaded work; elsewhere squat wave / record attempts
 3a 3b 3c  Accessories, coach accessories, flex skill
