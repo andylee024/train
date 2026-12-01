@@ -12,6 +12,13 @@ Learn the approach and make the strength fast. Jumping is the main lift; the Oly
 
 ---
 
+## Shoulder finisher (U1 + U2, last thing, from Dec 1)
+For the jerk and snatch catch: strength at full lock-out, not just mobility. About 8 minutes.
+- Chest-to-wall handstand hold 3×30 s (progress: shoulder taps, then longer holds)
+- Bottoms-up kettlebell carry, overhead, 3×20 m/side (light KB, wrist stacked, ribs down)
+- Band external rotation 2×15/side
+Skip the handstand and carry if the shoulder is ≥ 3/10; band work only.
+
 ## Standard warm-up (every session, ~10', from Nov 30)
 Same four steps, same order. Only the Bar step changes with the day's first coach lift.
 1. **Move:** world's greatest stretch 3/side · frog rockers ×10 (back only as far as the right hip stays pinch-free) · air squats ×10; rate the right-hip pinch 0–10 on the last 3. At 3+: 40 s band hip distraction on the right, recheck. At 4+ that day: catch cleans/snatches high (power position), raise squat boxes a notch.
