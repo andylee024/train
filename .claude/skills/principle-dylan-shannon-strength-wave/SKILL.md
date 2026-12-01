@@ -8,9 +8,9 @@ description: Andy's strength principle, from Dylan Shannon. Strength lifts progr
 **What Andy has learned:** wave progression is how he gains strength (every logged strength PR, incl. 295×8 and 215×6). Upper body is still beginner-fast, so it progresses in bigger jumps than +5. In a jump-first arc the squat is held, not chased: one exposure a week, two sets, is enough (Catalyst maintenance range 5–15 reps/week at 80–90%).
 
 ## The rules
-1. **Rep ranges rotate weekly:** 8s → 6s → 4s → light, then repeat. Each range keeps its own record.
+1. **Rep ranges rotate weekly.** Squat: 8s → 6s → 4s → light, then repeat. **Bench + pull-up: 8s → 6s → 4s, then repeat, with no planned light week** (Andy, Dec 1, 2026). Each range keeps its own record.
 2. **Squat (Sun):** 2 sets, **to a box at pain-free depth**, RPE ≤ 8. Beat the range record only when the hip is quiet. Her heavy front squat, when programmed, is that week's squat.
-3. **Upper (Mon, bench + weighted pull-up): record attempt every session.** Target = best ever in that range plus: **+10 lb** if the last attempt was RPE ≤ 8 · **+5** at RPE 8.5–9 · same weight, +1 rep on a miss. Then 2 back-off sets at −5–10%. Pull-up strength is scored on total load (BW + added).
+3. **Upper (Mon, bench + weighted pull-up): record attempt every session.** Target = best ever in that range plus: **+10 lb** if the last attempt was RPE ≤ 8 · **+5** at RPE 8.5–9 · same weight, +1 rep on a miss. Then 2 back-off sets at −5–10%. Pull-up strength is scored on total load (BW + added). **Back off only when it feels heavy:** if warm-up sets move slow, or the last attempt in this range was missed at RPE 9.5+, skip the record that day and do 3 sets at −10%; the record attempt comes back next session.
 4. **The wave is permanent.** A 1–2-week peak may be bolted on before a test (W9–W12), then the wave resumes.
 5. **Rest:** 3–5' heavy sets; start when ready.
 

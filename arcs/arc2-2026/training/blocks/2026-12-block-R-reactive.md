@@ -36,7 +36,7 @@ Get springy. Most jumping of the year: depth jumps from the best box height, bou
 |---|---|---|---|---|
 | **Rep range** | 8s | 6s | 4s | light + **RETEST** |
 | **Sun 2a squat** | 2×8 @ 300 (beat 295 only if the hip is quiet) | 2×6 @ 315 | 2×4 @ 330 | 2×5 @ 275 |
-| **Mon bench / pull-up** | record 8s per rule → 2 back-offs | record 6s per rule | record 4s per rule | 2×5 @ 185 · 2×5 @ +30 |
+| **Mon bench / pull-up** | record 8s per rule → 2 back-offs | record 6s per rule | record 4s per rule | record 8s per rule (no light week for upper; back off only if it feels heavy) |
 | **Tue 2b approach jumps** | **10** (re-entry) | 12 | 15 | 6 + ladder retest |
 | **Tue 3a depth jump** | **18" 3×4** (re-entry, Block P dose) | box test 18→24", 4×3 | best box + 3-step run-in 4×3 | 18" 2×3 |
 | **Thu 2b speed squat** | 6×2 @ 225 | 6×2 @ 235 | 6×2 @ 245 | 3×2 @ 225 |
