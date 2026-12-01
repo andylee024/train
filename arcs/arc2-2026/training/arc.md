@@ -24,7 +24,7 @@
 | Right groin / adductors | ⚠️ Limited | Treated with the hip as one right-side problem; pain-free range only |
 | Body composition | ⚠️ Unknown | 189 lb last logged Jul 30 |
 
-**Where you need to go (Jan 30):** ball ladder rung 1 (tennis ball, ≈10'2") → **rung 4 volleyball clean (≈10'6")**, plan aims at rung 5–6 · hand depth fingertips/palm → wrist · power clean 225 → 240 · power C&J 205 → 235 · power snatch 104 → 135 · right-hip seated IR = left, pain-free · OHS 40 kg clean → 60 kg · squat held 375–385 · bench 258 → 275 · weighted pull-up +55×6 → +115 · bodyweight 189 → 184.
+**Where you need to go (Jan 30):** ball ladder rung 1 (tennis ball, ≈10'2") → **rung 4 volleyball clean (≈10'6")**, plan aims at rung 5–6 · hand depth fingertips/palm → wrist · power clean 225 → 240 · power C&J 205 → 235 · power snatch 104 → 135 · right-hip seated IR = left, pain-free · OHS 40 kg clean → 60 kg · squat held 375–385 · bench 258 → 275 · weighted pull-up +55×6 → +115 · bodyweight 194 (Nov 30) → 186.
 
 ## The approach (why the plan looks like this)
 - **Strength isn't the limiter.** 2× BW squat and a 225 clean at 189 lb is enough force for 10'6". Power clean ÷ squat = 0.60 (< 0.75): force is made slowly. The missing pieces — approach technique (worth 4–6" per THP), reactive stiffness, fresh max-intent jumping, a few pounds — were never trained.
