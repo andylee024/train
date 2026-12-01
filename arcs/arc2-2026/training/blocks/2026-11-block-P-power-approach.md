@@ -17,7 +17,7 @@ Same four steps, same order. Only the Bar step changes with the day's first coac
 1. **Move:** world's greatest stretch 3/side · frog rockers ×10 (back only as far as the right hip stays pinch-free) · air squats ×10; rate the right-hip pinch 0–10 on the last 3. At 3+: 40 s band hip distraction on the right, recheck. At 4+ that day: catch cleans/snatches high (power position), raise squat boxes a notch.
 2. **Activate:** band above the knees: lateral walks 10 steps each way · monster walks 10 forward, 10 back.
 3. **Jump:** pogos 2×10 · vertical jumps ×3, each fast. Jump days add 2 build-up 10 m sprints + 2 sub-max approach jumps; upper days pogos only.
-4. **Bar, speed under the bar** (empty bar, 3 each): **clean** = tall clean → high-hang clean · **snatch** = tall snatch → high-hang snatch · **jerk** = dip and drive → push press → split jerk (Fri, after the overhead opener). Catch at pain-free depth. Cue: meet the bar, don't wait for it. Court-only days skip the bar.
+4. **Bar, speed under the bar** (empty bar, 3 each): **clean** = tall clean → high-hang clean · **snatch** = tall snatch → high-hang snatch → snatch balance · **jerk** = dip and drive → push press → split jerk (Fri, after the overhead opener). Catch at pain-free depth. Cue: meet the bar, don't wait for it. Court-only days skip the bar.
 
 ## §1 The week (fixed)
 
