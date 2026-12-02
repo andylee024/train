@@ -28,6 +28,13 @@ Get springy. Most jumping of the year: depth jumps from the best box height, bou
 | Basketball | after Sat, kept short | **≤ 30 min, or skip** — it eats the contact budget |
 | Mon + Fri deep-squat ladder | 2 sets each, levels set at the W4 retest | **3–4 sets each**; move slots up per the Block P ladder rules (one slot at a time, test met) |
 
+**Added Dec 1–2, 2026 (plan frozen from Sun Dec 6; changes only at the W8 review, or for pain / missed sessions):**
+- **Mon U1:** her lighter Olympic lift(s) first (budget 25' per lift) → bench + pull-up record (8s/6s/4s, no light week) → weighted dips 3×6–8 · chest-supported row 3×8–10.
+- **Fri U2:** her jerk work → incline DB press 3×10 · neutral-grip chin-up 3×10 · landmine press 3×10 · single-arm row 3×12.
+- **Mon + Fri end:** hip circuit trimmed to 10' (CARs → 90/90 lift-offs 3×5/side → goblet box squat 3×6) · **side split / kick**: horse-stance squat 3×6 · side-kick hold 3×5/side (3 s at the top) · **shoulder finisher**: handstand hold 3×30 s · bottoms-up KB carry 3×20 m/side · band ER 2×15. Hip stretches (TR-409) in the rest periods.
+- **Thu P1 end:** tendon block: Spanish squat hold 3×45 s · tibialis raise 2×20.
+- Tickets: Focus column (Oly · Strength · Power · Jump · Sprint · Accessory · Hip · Shoulder · Test), short exercise names, details in a Notes line.
+
 ---
 
 ## §2 Week deltas
