@@ -1,50 +1,72 @@
 ---
 name: principle-training-rhythm
-description: Andy's structure principle. Four core days he reliably trains (Sun/Mon/Tue/Thu) carry everything that must happen, with the max-jump session on Tuesday; Fri/Sat are bonuses allowed to fail. Sessions are 1a/2a/3a blocks (~6 exercises) with a 60-min core and an optional 30-min block 4. Load whenever laying out a session or a week.
+description: Andy's structure principle. One fixed week that stays the same across arcs — 2 leg days, 2 upper days, 2 jump days, 1 flexibility day, Olympic lifting 4–6×/week (coach days + self-regulated technique days) — with fixed session templates (warm-up · 1 Oly · 2 Strength/Approach · 3 Support/Reactive · 4 Finisher). Blocks change the focus of each slot, never the shape. Load whenever laying out a session or a week.
 ---
 
 # Principle: Training Rhythm
 
-**What Andy has learned:** he completes 3.6–3.9 sessions a week no matter how many are planned (every block, May–Nov 2026), and the last day on the list is the one that goes — Saturday's jump day was the first casualty in all four blocks. So the plan is built for the week he actually keeps: four core days carry the goal, and the priority session sits on the most reliable day. Complexity spikes precede fall-offs; sessions stay ~6 exercises in numbered blocks.
+**What Andy has learned:**
+- He completes 3.6–3.9 sessions a week however many are planned (May–Nov 2026), and the last item on a list is what goes.
+- Cherry-picking the coach's program left her lifts ~⅓ done (W5, Dec 2026).
+- Tacking circuits onto the end of a session meant they were skipped ~3 in 4 times.
 
-## 1. Session structure (60-min core + optional 30)
+So the week has **one fixed shape that never changes between arcs** (decided Dec 13, 2026). Only the focus of each slot changes from block to block (`principle-thp-trait-blocks`), and the important work sits early in each session.
+
+## 1. The fixed week
+
+| Day | Session | Olympic lifting | Main job | Status |
+|---|---|---|---|---|
+| Sun | **L1 · Legs A** | **Coach day** (heavy clean day) | Squat wave + single-leg strength | Core |
+| Mon | **U1 · Upper A** | **Coach day** (snatch / overhead) | Bench + pull-up records | Core |
+| Tue | **J1 · Jump A** | Technique primer | Max approach + reactive — **the priority** | Core |
+| Wed | **F · Flexibility** | — | The arc's flexibility target, measured weekly | Core (20–30', home is fine) |
+| Thu | **L2 · Legs B** | **Coach day** (squat / pull / jerk) | Second leg-strength day + single-leg hinge + short sprints | Core |
+| Fri | **U2 · Upper B** | Technique (jerk) | Second bench + pull-up day · overhead position | Bonus |
+| Sat | **J2 · Jump B** | Technique primer | Approach + dunks + single-leg / lateral plyos | Bonus |
+
+- **Counts, every week:**
+  - 2 leg-strength days, 2 upper days, 2 jump days, 1 flexibility day.
+  - Olympic lifting 4–6× (3 coach days + technique on Tue, and on Fri/Sat when done).
+- **48-hour rule:** heavy legs (Sun, Thu) ≥48 h before a jump day (Tue, Sat). Upper days fall the day before a jump day.
+- **No heavy pulls on Friday.** Nothing deep or loaded for flexibility within 48 h before Tue/Sat.
+- **Priority when the week shrinks:** Tue → Sun → Mon → Thu → Wed. Skipping Fri/Sat is by design, but then bench/pull-up drop to once a week.
+- **Protect the dunk:** Tuesday hand depth down two weeks running → lighten the leg days (Thu back to speed squat, Sun to 2 squat sets).
+
+## 2. Session templates (fixed)
 
 ```
-Warm-up   10' — Move · Activate · Jump · Bar: WGS + frog rockers + air squats (right-hip pinch check) → band walks → pogos + vertical jumps → empty-bar speed-under drills for the day's first Oly lift (tall + high-hang clean/snatch, or jerk drills). Dynamic only.
-1a (1b)   Coach Olympic lift(s), as she writes them — opens every session that has one (on Tue, her light lift is the primer)
-2a 2b 2c  Main block: on Tue/Thu/Sat, jumps + sprints first (fresh), then loaded work; elsewhere squat wave / record attempts
-3a 3b 3c  Accessories, coach accessories, flex skill
-4         Optional (+30'): upper finish, extra technique jumps, second half of a flex skill
+LIFT DAY (L1 · L2 · U1 · U2)                                   75–90'
+  Warm-up  10'  Move · Activate · Jump · Bar (TR-408)
+  1a 1b         Oly: coach lifts (L1/U1/L2) or technique (U2)   25–35'
+  2a 2b         Strength: main lift + paired lift (or hip work in the rests)   20–25'
+  3a 3b 3c      Support: single-leg (legs) / accessories (upper) + coach accessories   15–20'
+  4             Finisher: hip rotation (legs) · shoulder or overhead (upper)   5–10'
+
+JUMP DAY (J1 · J2)                                             ~60'
+  Warm-up  10'  jump-day rows + bar rows for the primer
+  1a            Oly technique primer, then 4–8' to the first jump   ~10'
+  2a–2d         Approach: ladder · drills · max approach jumps · sprints · dunks (J2)
+  3a–3d         Reactive: two-leg (depth jumps) + single-leg / lateral plyos
+  4a 4b         Hip rotation strength (hip airplane, 90/90 lift-off, side-lying IR lift)
+
+FLEX DAY (F)                                                   20–30'
+  1             Test (the arc's flexibility number, same setup weekly)
+  2             Mobilize → Stabilize
+  3             Integrate (loaded / end-range positions)
 ```
 
-- **Rest:** heavy strength 3–5' · Olympic lifts 2–3' · jumps / sprints 2' · plyo accessories 90" · accessories 60–90".
-- **Running short:** block 4 goes, then block 3. Never block 2.
-- **Order: Olympic lift → jumps and sprints → loaded work → accessories.** If the coach programs a heavy lift on a Tuesday slot, the jumps go first that day.
+- **Rest:** heavy strength 3–5' · Olympic lifts 2–3' · jumps / sprints 2' · plyos 90" · accessories 60–90".
+- **Running short:** cut from the bottom: block 4, then 3c, then 3b. Never 1a or 2a.
+- **Order on jump days:** primer → approach / sprints → reactive → hip. Never heavy Olympic sets before the jumps.
+- **Upper days:** hip stretches (TR-409) in the rest periods, never between Olympic sets.
 
-## 2. The weekly split (4 core + 2 bonus)
-
-| Day | Workout | Status | Role |
-|---|---|---|---|
-| **Sun** | **L1 · Olympic + Strength** | Core | coach heavy clean day · squat wave 2 sets to box · hip thrust / Nordic · +30' upper finish |
-| **Mon** | **U1 · Upper + Hip skill** | Core | bench + pull-up record attempts · pogos filler · flex skill 1 (hip IR, 20') |
-| **Tue** | **J1 · Max Jump + Reactive** | **Core — the priority** | coach light lift (primer) · ball ladder (rim day) · approach drills · max approach jumps, hand depth noted · sprints 4×10–30 m · depth jumps · hops |
-| **Wed** | **R · Rest** | — | 8-min hip routine |
-| **Thu** | **P1 · Power + Approach** | Core | coach clean + pull · sprints 6×20 m (R: + flying 10s) · jump squat / speed squat + box-jump contrast · technique approach jumps |
-| **Fri** | **U2 · Overhead + Shoulder skill** | Bonus | flex skill 2 (overhead, 20') · coach jerk / overhead day · light upper, no legs |
-| **Sat** | **J2 · Dunk** | Bonus | 3 short sprints · approach jumps · ladder test if Tue had no rim · dunk attempts · basketball after |
-
-- **48-hour rule:** heavy legs (Sun) ≥48 h before the max-jump day (Tue). Thu is light on the legs so Sat stays fresh. No heavy pulls or deep/loaded stretching on Fri.
-- **Priority when the week shrinks:** Tue → Sun → Mon → Thu. Skipping Fri/Sat is by design, not a fall-off.
-- **Basketball:** Saturday after J2, kept short. It counts toward the week's contacts.
-- **Measurement is part of the rhythm:** ball ladder once a week at a rim (Tue, else Sat — then Sat isn't optional), bodyweight every Sun; both to Supabase (`measurements`, `daily_metrics`).
-
-## 3. Fillers
-- U1: pogos ×10 between heavy rounds (reactive, never fatiguing).
-- U2: the overhead flex skill opens the session; block 3 holds its end-range holds.
-- Flex skills never go deep within 48 h of Tue/Sat and never the day after heavy work.
+## 3. Two kinds of Olympic day
+- **Coach day (Sun, Mon, Thu):** her **main Olympic lifts are required, as written** (clean, snatch, jerk and push-press variants, at her % and sets). Her squats, pulls and accessories are optional. They fill the 1b, 2a or 3-slots when they fit, and can be the day's strength lift (her heavy front squat = L2's squat). Placement: `principle-dnt-olympic-lifts`.
+- **Technique day (Tue, Fri, Sat):** ~10–15', 3–5 sets of 1–2 at ≤70% (≤80% for a primer). Self-regulated: stop when a rep looks off, or when the bar is fast and you feel primed. Never grinding.
 
 ## Anti-patterns
+- ❌ Changing the week's shape for a block: change the slot focus instead.
 - ❌ The #1 priority on an optional or weekend day.
-- ❌ Heavy legs the day before a jump day.
-- ❌ More than ~6 working exercises; a second external program bolted on top.
-- ❌ Loaded work before the jumps and sprints on Tue/Thu/Sat. Static stretching before jumping.
+- ❌ Heavy legs the day before a jump day. Heavy Olympic volume (6×2 at 85%) before jumps.
+- ❌ Important work in block 4; circuits tacked on after the session's main work.
+- ❌ A second external program bolted on top. Her days fold into the fixed week.

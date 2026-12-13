@@ -8,7 +8,7 @@
 | G1 | **Dunk a volleyball** | ladder rung 4 clean (≈10'6"); plan aims at rung 5–6 so rung 4 lands with margin; filmed dunk | Jan 30 · ball ladder weekly |
 | G2 | **Olympic lifts** with the DNT coach | power clean 240 · power C&J 235 · power snatch 135 | Jan 14 |
 | G3 | **Flexibility as a skill** | right-hip IR = left, pain-free · 40 kg OHS clean → 60 kg | W4 / W8 / W12 |
-| G4 | **Strength held** | squat 375–385 single Jan 17 · bench 275 · pull-up +115 · **405 → 2027** | Jan 17 |
+| G4 | **Strength building** (2 leg + 2 upper days a week, from Dec 13) | squat 375–385 single Jan 17 · bench 275 · pull-up +115 · **405 → 2027** | Jan 17 |
 
 ## Assessment (what 24 weeks showed, May 24 – Nov 7, 2026)
 
@@ -29,7 +29,7 @@
 ## The approach (why the plan looks like this)
 - **Strength isn't the limiter.** 2× BW squat and a 225 clean at 189 lb is enough force for 10'6". Power clean ÷ squat = 0.60 (< 0.75): force is made slowly. The missing pieces — approach technique (worth 4–6" per THP), reactive stiffness, fresh max-intent jumping, a few pounds — were never trained.
 - **A 4-day core you actually keep.** You average 3.6–3.9 sessions/week regardless of plan and the Saturday jump day was the first casualty every block. So the max-jump session is **Tuesday**, 48 h after Sunday legs; Sun/Mon/Tue/Thu carry everything that must happen; Fri/Sat are bonuses allowed to fail.
-- **Olympic lifts stay, as power work, and open every session** as the coach writes them: heavy clean day Sun, clean + pull Thu, snatch/light Tue, overhead Fri. Her back squat is skipped; the squat wave runs once a week, two sets to a box.
+- **Olympic lifts 4–6× a week** (from Dec 13): her main lifts required as written on the coach days (Sun clean · Mon snatch/overhead · Thu squat/pull), her squats/pulls/accessories optional, self-regulated technique work on Tue/Fri/Sat (a primer before jumps). The Sunday squat wave is his; her heavy squat is Thursday's leg-strength lift.
 - **Flexibility is a skill, not recovery.** Two targets (hip IR Mon, overhead Fri), two 20-minute sessions a week, six-plus weeks to see it, re-tested W4/W8. Nothing deep within 48 h of a jump day.
 - **The jump is measured like a lift** — ball ladder weekly, into `measurements`. Everything unmeasured in the last arc died within three weeks.
 
@@ -37,8 +37,8 @@
 1. **Strength runs on waves** (`principle-dylan-shannon-strength-wave`): 8s → 6s → 4s → light, a record per range; squat at 2 sets to a box this arc; bench/pull-ups make a record attempt every session (+10 at RPE ≤ 8, +5 at 8.5–9).
 2. **One trait per block** (`principle-thp-trait-blocks`): Power + Approach → Reactive → Test; beginner plyo volume, one variable at a time; sprints on Tue and Thu inside the budget.
 3. **The coach owns the Olympic lifts** (`principle-dnt-olympic-lifts`): her lifts as written, her days placed by type, never stacked on top of the week.
-4. **Training rhythm** (`principle-training-rhythm`): 4 core + 2 bonus; Olympic lift → jumps and sprints → loaded work → accessories; 60-min core + optional 30.
-5. **Flexibility as a skill** (Matt Smith): one skill this arc, **deep squat, 2×/week (Mon + Fri, after upper)**, loaded and isometric, depth pain-guided. Overhead is a 5' Friday opener; side split waits until after Jan 30.
+4. **Training rhythm** (`principle-training-rhythm`): one fixed week every arc: 2 leg · 2 upper · 2 jump · 1 flexibility day; lift days 75–90' (warm-up · 1 Oly · 2 Strength · 3 Support · 4 Finisher), jump days ~60' (primer · approach · reactive · hip). Blocks change the slot focus, never the shape.
+5. **Flexibility as a skill** (Matt Smith): its own session, **Wed F (20–30')**, measured weekly (seated hip IR L/R); mobilize → stabilize → integrate. Overhead position on Fri U2 (block 4). Hip-rotation strength on jump days and Sunday.
 6. **Measure the goal:** ladder weekly, bodyweight Sunday, tests W1/W4/W8 — all in Supabase. If the number isn't in the log, the session didn't count.
 
 ## Blocks
@@ -50,8 +50,8 @@
 
 Each block file = §1 the fixed week (seven session tables) + §2 a per-week deltas table (rep range, loads, jump counts, coach lifts, notes). No separate week files.
 
-## The week (4 core + 2 bonus)
-Sun L1 Olympic + Strength (core) · Mon U1 Upper + Hip skill (core) · **Tue J1 Max Jump + Reactive (core, the priority)** · Wed rest + hip routine · Thu P1 Power + Approach (core) · Fri U2 Overhead + Shoulder skill (bonus) · Sat J2 Dunk (bonus). Priority if the week shrinks: Tue → Sun → Mon → Thu. Details: `principle-training-rhythm`.
+## The week (fixed shape, from Dec 13)
+Sun L1 Legs A (coach clean day + squat wave + single-leg) · Mon U1 Upper A (coach snatch/overhead day + bench/pull-up records) · **Tue J1 Jump A (priority)** · Wed F Flexibility · Thu L2 Legs B (coach squat/pull day + single-leg hinge + short sprints) · Fri U2 Upper B (jerk technique + 2nd bench/pull-up + overhead, bonus) · Sat J2 Jump B (primer + dunks + single-leg plyos, bonus). Priority if the week shrinks: Tue → Sun → Mon → Thu → Wed. Details: `principle-training-rhythm`.
 
 ## Diagnosis
 Strength-dominant, explosive- and reactive-deficient (power clean ÷ squat = 0.60 < 0.75), position-limited (right-hip impingement pattern; overhead position, OHS 115 vs clean 225). Plyo training age: beginner → 40–60 contacts/session to start.
@@ -61,19 +61,19 @@ Strength-dominant, explosive- and reactive-deficient (power clean ÷ squat = 0.6
 
 ## Constraints
 - Session order: coach's Olympic lift first, as written → jumps and sprints (Tue 4×10–30 m, Thu 6×20 m, Sat 3×10 m) → loaded work → accessories.
-- Heavy legs ≥48 h before Tue. Thu light on the legs. Nothing deep or loaded for flexibility within 48 h of Tue/Sat, never the day after heavy work.
+- Heavy legs (Sun, Thu) ≥48 h before Tue and Sat. Nothing deep or loaded for flexibility within 48 h of Tue/Sat, never the day after heavy work. Tuesday hand depth down 2 weeks running → lighten the leg days.
 - Right hip + groin: physio-cleared; depth pain-guided (≤ 3/10), box lowered as range comes; pain ≥ 3/10 → movement out. Left knee: no deep squats cold; ≥ 3/10 during a session → no depth jumps. Shoulders: not a current issue.
-- Coach's lifts as written; placement per `principle-dnt-olympic-lifts`; her back squat skipped; never stacked on top of the week.
+- Coach's main Olympic lifts as written (required); the rest of her program optional; placement per `principle-dnt-olympic-lifts`; never stacked on top of the week.
 - Bodyweight **194 (Nov 30) → 186 by Jan 30** (~0.9 lb/week; reset from 184). Modest deficit, biggest on rest days; protein **~185 g/day** (≈1 g per lb of goal weight), 4 feedings of ~45 g. Weigh in Sunday mornings.
 - ≤ 6 working exercises a session; 60-min core + optional 30-min block 4.
 
 
 ## Agent rules (read on every session start)
-- **Hot path:** week = `(today − Nov 8) ÷ 7 + 1`; open the block file for that week (`blocks/`), read §1 for the day's table and §2 for the week's row. Core days Sun/Mon/Tue/Thu; Fri/Sat are bonuses. Missed day → skip it and run the current week as written (no make-ups, no repeated loads); never double up.
+- **Hot path:** week = `(today − Nov 8) ÷ 7 + 1`; open the block file for that week (`blocks/`), read §1 for the day's table and §2 for the week's row. Core days Sun/Mon/Tue/Wed/Thu; Fri/Sat are bonuses. Missed day → skip it and run the current week as written (no make-ups, no repeated loads); never double up.
 - **Tuesday is the priority session.** Coach's light lift first (if any), ball ladder on the rim day, approach drills, max approach jumps, sprints, depth jumps.
-- **Coach lifts** (`coach-programs/`): heavy clean day → Sun 1a · clean + pull → Thu 1a/1b · snatch / light → Tue 1a · jerk / overhead → Fri 1a · back squat skipped · heavy front squat = that week's squat, to a box. New PDF → copy here, add a README row, fill the §2 coach rows.
+- **Coach lifts** (`coach-programs/`): clean day → Sun L1 1a/1b · snatch / overhead → Mon U1 1a/1b · squat / pull / jerk dip → Thu L2 (her squat = L2 2a) · jerk overflow → Fri U2 technique. New PDF → copy here, add a README row, fill the §2 coach rows.
 - **Injury rules:** right hip + groin — physio-cleared; depth pain-guided (≤ 3/10), ≥ 3/10 → out for the week. Left knee — never deep cold (box squats + Spanish-squat holds first); ≥ 3/10 during a session → no depth jumps. Shoulders — not current; landmine / hang variants if anything returns ≥ 3/10. Propose swaps, don't dictate.
-- **Flex skills:** hip IR (Mon, 20') · overhead (Fri, 20'). Nothing deep within 48 h of Tue/Sat.
+- **Flex skills:** Wed F (hip IR, measured) · overhead in Fri U2 block 4. Nothing deep within 48 h of Tue/Sat.
 - **Logging:** sets → Supabase `exercise_sets`; bodyweight → `daily_metrics` (Sun); ladder / hand depth / flexibility tests → `measurements`. Never executed sets in markdown.
 - **Athlete facts:** `../../profile.md` (living). Warm-ups are the first line of each session table in the block file. This file is the strategy; the block files are the prescription; the skills are the rules.
 - **Escalate:** two core sessions missed in a row · ladder flat 3 weeks · squat top set −5% two weeks · pain ≥ 3/10 for 5+ days.

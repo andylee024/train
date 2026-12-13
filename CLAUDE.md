@@ -31,7 +31,7 @@ Goals (priority order):
 
 Key facts:
 - **Programming = the skills below.** Don't invent structure; build with `build-workout-plan`.
-- **Week = 4 core days (Sun L1 · Mon U1 · Tue J1 max jump · Thu P1) + 2 bonus (Fri U2 · Sat J2).** Tuesday is the priority session; heavy legs ≥48 h before it.
+- **The fixed week (same shape every arc, since Dec 13, 2026):** Sun L1 Legs A · Mon U1 Upper A · **Tue J1 Jump A (priority)** · Wed F Flexibility · Thu L2 Legs B · Fri U2 Upper B (bonus) · Sat J2 Jump B (bonus). Olympic lifting 4–6×/week: coach days Sun/Mon/Thu (her main lifts required), technique days Tue/Fri/Sat. Blocks change slot focus, never the shape. Heavy legs ≥48 h before Tue and Sat. Templates: `principle-training-rhythm`.
 - **Today's workout:** week number → `arcs/arc2-2026/training/blocks/` → §1 day table + §2 week row. Agent rules for the arc are in its `training/arc.md`.
 - **No BJJ.** Right hip: impingement pattern — box depth, ≥3/10 → movement out. Left shoulder: no barbell overhead above 3/10. Knee ≥3/10 → no depth jumps.
 - Measurement is part of the plan: best touch every Tue (`touch 10'4"` in the set note), bodyweight every Sun, retests W4 / W8.

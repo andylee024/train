@@ -12,6 +12,22 @@ Get springy. Most jumping of the year: depth jumps from the best box height, bou
 
 ---
 
+## §0 From W6 (Sun Dec 13): the fixed week, Block R focus
+
+The week now has the permanent shape in `principle-training-rhythm` (decided Dec 13 after the W5 review: coach lifts ~⅓ done, strength once a week, no single-leg work, flexibility unmeasured). Block R only sets the focus of each slot. Where §1 below conflicts, this section wins.
+
+| Day | Session | Block R focus |
+|---|---|---|
+| Sun | L1 Legs A | her clean day (required) · **back squat wave 2–3 sets, RPE ≤ 8** (W6 6s @ 300) · Bulgarian split squat 3×6 · her back extension · hip airplane |
+| Mon | U1 Upper A | her snatch / overhead day (required) · bench + pull-up records · her dips / HLR · shoulder finisher |
+| Tue | J1 Jump A | hang power snatch primer ≤65% · ladder · drills · 12–15 max approach · sprints · depth-jump box test · **single-leg box jumps, single-leg bounds**, SL pogos · hip airplane + 90/90 (~90 contacts) |
+| Wed | F Flexibility | seated hip IR L/R test · PAILs/RAILs → 90/90 lift-off → side-lying IR lift → deep squat hold + side split |
+| Thu | L2 Legs B | her squat / pull / jerk-dip day · **her squat = the leg-strength lift (RPE ≤ 8)** · hang power clean technique · 4×20 m sprints · single-leg RDL 3×8 · core |
+| Fri | U2 Upper B | split jerk technique ≤70% · bench 3×5 + pull-up 3×5 (RPE 7–8) · incline DB + row · OHS 40 kg pause 3×3 · band ER |
+| Sat | J2 Jump B | hang power clean primer ≤80% (3 sets) · sprints · approach · dunk attempts · **lateral bounds**, SL pogos · side-lying IR lift + hip airplane |
+
+**Guardrail:** Tuesday hand depth down two weeks running → Thu back to speed squat 6×2 @ 60%, Sun back to 2 squat sets.
+
 ## §1 Swaps vs Block P (everything else unchanged)
 
 | Day · slot | Block P | **Block R** |
@@ -42,11 +58,11 @@ Get springy. Most jumping of the year: depth jumps from the best box height, bou
 | | W5 · Dec 6–12 | W6 · Dec 13–19 | W7 · Dec 20–26 | W8 · Dec 27 – Jan 2 |
 |---|---|---|---|---|
 | **Rep range** | 8s | 6s | 4s | light + **RETEST** |
-| **Sun 2a squat** | 2×8 @ 300 (beat 295 only if the hip is quiet) | 2×6 @ 315 | 2×4 @ 330 | 2×5 @ 275 |
+| **Sun 2a squat** | 2×8 @ 300 (beat 295 only if the hip is quiet) · done 2×8 @ 285 | 2×6 @ **300** (+1 if set 2 ≤ RPE 7; was 315) | 2×4 @ 330 | 2×5 @ 275 |
 | **Mon bench / pull-up** | record 8s per rule → 2 back-offs | record 6s per rule | record 4s per rule | record 8s per rule (no light week for upper; back off only if it feels heavy) |
 | **Tue 2b approach jumps** | **10** (re-entry) | 12 | 15 | 6 + ladder retest |
 | **Tue 3a depth jump** | **18" 3×4** (re-entry, Block P dose) | box test 18→24", 4×3 | best box + 3-step run-in 4×3 | 18" 2×3 |
-| **Thu 2b speed squat** | 6×2 @ 225 | 6×2 @ 235 | 6×2 @ 245 | 3×2 @ 225 |
+| **Thu 2b speed squat → L2 2a her squat** | 6×2 @ 225 | her front squat 5×3 @ 275 (RPE ≤ 8) | her wk7 squat | 3×2 @ 225 (light) |
 | **Thu 2a sprints** | 6×20 m + 2 flying 10s | same | 4×20 m + 3 flying 10s | 3×20 m |
 | **Sat 2b dunk ball** | mini ball → volleyball | volleyball | volleyball | volleyball |
 | **Coach** | DNT wk5 (received Dec 6): Sun 1a stand-in power clean 5×2 → 205 + clean DL 3×3 @ 245 (PDF not in yet) · **Mon** 1a rack push press 80% 4×2 @ 120 · 1b BTN rack jerk 75% 6×3 @ 125 · seal row 5×8 → 3b · **Thu** 1a power clean 85% 6×2 @ 205 · 1b deficit clean DL 5×3 @ 90–95 kg · side bends → 4c · **Fri** 1a jerk practice @ 40 kg · 1b strict press 4×6 · single-arm pull 5×10 → 3a · dropped: back squat 5×5 (squat wave), single-leg DL 3×8 + back extension 5×10 (Sun already done) | DNT wk6: **Sun** 1a power clean 85% 6×2 @ 205 · 1b panda pull 4×3 · back extension 5×10 → 3c · **Mon** 1a power snatch 80% 6×2 @ 85 · 1b snatch high pull 80% 5×3 @ 100 · bar dip 5×10 → 3a · hanging leg raise 4×12 → 3c · **Thu** 1a front squat 85% 5×3 @ 275 (replaces the speed squat this week) · **Fri** 1a jerk dip 4×3 · plank 4×30 s · back extension 5×10 | per DNT wk7–8 (~Dec 19) | light |
