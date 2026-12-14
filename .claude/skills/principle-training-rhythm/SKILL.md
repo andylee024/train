@@ -38,7 +38,7 @@ So the week has **one fixed shape that never changes between arcs** (decided Dec
 LIFT DAY (L1 · L2 · U1 · U2)                                   75–90'
   Warm-up  10'  Move · Activate · Jump · Bar (TR-408)
   1a 1b         Oly: coach lifts (L1/U1/L2) or technique (U2)   25–35'
-  2a 2b         Strength: main lift + paired lift (or hip work in the rests)   20–25'
+  2a 2b         Strength: two main lifts. Legs: 2a squat · 2b hinge. Upper: 2a push · 2b pull   20–25'
   3a 3b 3c      Support: single-leg (legs) / accessories (upper) + coach accessories   15–20'
   4             Finisher: hip rotation (legs) · shoulder or overhead (upper)   5–10'
 
