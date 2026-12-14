@@ -49,10 +49,12 @@ JUMP DAY (J1 · J2)                                             ~60'
   3a–3d         Reactive: two-leg (depth jumps) + single-leg / lateral plyos
   4a 4b         Hip rotation strength (hip airplane, 90/90 lift-off, side-lying IR lift)
 
-FLEX DAY (F)                                                   20–30'
+FLEX DAY (F)                                                   25–30'
   1             Test (the arc's flexibility number, same setup weekly)
-  2             Mobilize → Stabilize
-  3             Integrate (loaded / end-range positions)
+  2             Mobilize: short, opens the range (PAILs/RAILs, distraction)
+  3a–3e         END-RANGE STRENGTH, most of the session: active lifts at end range
+                (90/90 lift-off, side-lying IR lift) + loaded holds (goblet deep squat,
+                elevated side hinge, side split isometric). Muscles on, never passive.
 ```
 
 - **Rest:** heavy strength 3–5' · Olympic lifts 2–3' · jumps / sprints 2' · plyos 90" · accessories 60–90".
