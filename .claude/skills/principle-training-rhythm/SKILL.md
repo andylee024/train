@@ -19,7 +19,7 @@ So the week has **one fixed shape that never changes between arcs** (decided Dec
 | Sun | **L1 · Legs A** | **Coach day** (heavy clean day) | Squat wave + single-leg strength | Core |
 | Mon | **U1 · Upper A** | **Coach day** (snatch / overhead) | Bench + pull-up records | Core |
 | Tue | **J1 · Jump A** | Technique primer | Max approach + reactive — **the priority** | Core |
-| Wed | **F · Flexibility** | — | The arc's flexibility target, measured weekly | Core (20–30', home is fine) |
+| Wed | **F · Flexibility** | — | End-range strength (horse stance, hip airplane) + the arc's flexibility target | Core (25–30', home is fine) |
 | Thu | **L2 · Legs B** | **Coach day** (squat / pull / jerk) | Second leg-strength day + single-leg hinge + short sprints | Core |
 | Fri | **U2 · Upper B** | Technique (jerk) | Second bench + pull-up day · overhead position | Bonus |
 | Sat | **J2 · Jump B** | Technique primer | Approach + dunks + single-leg / lateral plyos | Bonus |
@@ -50,12 +50,12 @@ JUMP DAY (J1 · J2)                                             ~60'
   4a 4b         Hip rotation strength (hip airplane, 90/90 lift-off, side-lying IR lift)
 
 FLEX DAY (F)                                                   25–30'
-  1             Test (the arc's flexibility number, same setup weekly)
-  2             Mobilize: short, opens the range (PAILs/RAILs, distraction)
-  3a 3b         END-RANGE STRENGTH, the main lifts: horse stance squat + hip airplane,
+  1             Mobilize: short, opens the range (PAILs/RAILs, distraction)
+  2a 2b         END-RANGE STRENGTH, the main lifts: horse stance squat + hip airplane,
                 progressed every week like a lift (load, stance width; records logged)
-  3c            The arc's flexibility target drill (now: 90/90 lift-off for hip IR)
-  4             Side split isometric, last. Muscles on, never passive.
+  2c            The arc's flexibility target drill (now: 90/90 lift-off for hip IR)
+  3             Side split isometric, last. Muscles on, never passive.
+  No weekly test: flexibility numbers are taken at the block retests (W4 / W8 / W12).
 ```
 
 - **Rest:** heavy strength 3–5' · Olympic lifts 2–3' · jumps / sprints 2' · plyos 90" · accessories 60–90".

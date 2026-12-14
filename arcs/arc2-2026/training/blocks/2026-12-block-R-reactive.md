@@ -21,7 +21,7 @@ The week now has the permanent shape in `principle-training-rhythm` (decided Dec
 | Sun | L1 Legs A | her clean day (required) · **back squat wave 2–3 sets, RPE ≤ 8** (W6 6s @ 300) · **RDL 3×6** (2b, RPE 7–8) · Bulgarian split squat 3×6 · her back extension · hip airplane + Copenhagen |
 | Mon | U1 Upper A | her snatch / overhead day (required) · bench + pull-up records · her dips / HLR · shoulder finisher |
 | Tue | J1 Jump A | hang power snatch primer ≤65% · ladder · drills · 12–15 max approach · sprints · depth-jump box test · **single-leg box jumps, single-leg bounds**, SL pogos · hip airplane + 90/90 (~90 contacts) |
-| Wed | F Flexibility | seated hip IR L/R test · PAILs/RAILs → **end-range strength: horse stance squat 4×8 + hip airplane 4×5/side (progress load weekly)** · 90/90 lift-off · side split isometric last |
+| Wed | F Flexibility | PAILs/RAILs → **end-range strength: horse stance squat 4×8 + hip airplane 4×5/side (progress load weekly)** · 90/90 lift-off · side split isometric last |
 | Thu | L2 Legs B | her squat / pull / jerk-dip day · **2a her squat (RPE ≤ 8) · 2b trap bar deadlift 3×3** · hang power clean technique · 4×20 m sprints · single-leg RDL 3×8 · core |
 | Fri | U2 Upper B | split jerk technique ≤70% · bench 3×5 + pull-up 3×5 (RPE 7–8) · incline DB + row · OHS 40 kg pause 3×3 · band ER |
 | Sat | J2 Jump B | hang power clean primer ≤80% (3 sets) · sprints · approach · dunk attempts · **lateral bounds**, SL pogos · side-lying IR lift + hip airplane |
