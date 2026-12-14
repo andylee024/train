@@ -18,7 +18,7 @@ The week now has the permanent shape in `principle-training-rhythm` (decided Dec
 
 | Day | Session | Block R focus |
 |---|---|---|
-| Sun | L1 Legs A | her clean day (required) · **back squat wave 2–3 sets, RPE ≤ 8** (W6 6s @ 300) · Bulgarian split squat 3×6 · her back extension · hip airplane |
+| Sun | L1 Legs A | her clean day (required) · **back squat wave 2–3 sets, RPE ≤ 8** (W6 6s @ 300) · **RDL 3×6** (2b, RPE 7–8) · Bulgarian split squat 3×6 · her back extension · hip airplane + Copenhagen |
 | Mon | U1 Upper A | her snatch / overhead day (required) · bench + pull-up records · her dips / HLR · shoulder finisher |
 | Tue | J1 Jump A | hang power snatch primer ≤65% · ladder · drills · 12–15 max approach · sprints · depth-jump box test · **single-leg box jumps, single-leg bounds**, SL pogos · hip airplane + 90/90 (~90 contacts) |
 | Wed | F Flexibility | seated hip IR L/R test · PAILs/RAILs → 90/90 lift-off → side-lying IR lift → deep squat hold + side split |
