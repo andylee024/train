@@ -38,7 +38,7 @@
 2. **One trait per block** (`principle-thp-trait-blocks`): Power + Approach → Reactive → Test; beginner plyo volume, one variable at a time; sprints on Tue and Thu inside the budget.
 3. **The coach owns the Olympic lifts** (`principle-dnt-olympic-lifts`): her lifts as written, her days placed by type, never stacked on top of the week.
 4. **Training rhythm** (`principle-training-rhythm`): one fixed week every arc: 2 leg · 2 upper · 2 jump · 1 flexibility day; lift days 75–90' (warm-up · 1 Oly · 2 Strength · 3 Support · 4 Finisher), jump days ~60' (primer · approach · reactive · hip). Blocks change the slot focus, never the shape.
-5. **Flexibility as a skill** (Matt Smith): its own session, **Wed F (25–30')**, measured weekly (seated hip IR L/R): a short mobilize block, then **end-range strength** (active lifts + loaded holds at end range) for most of the session. Overhead position on Fri U2 (block 4). Hip-rotation strength on jump days and Sunday.
+5. **Flexibility as a skill** (Matt Smith): its own session, **Wed F (25–30')**, measured weekly (seated hip IR L/R): a short mobilize block, then **end-range strength**: horse stance squat + hip airplane as weekly-progressed main lifts, the 90/90 lift-off for IR, side split isometric last. Overhead position on Fri U2 (block 4). Hip-rotation strength on jump days and Sunday.
 6. **Measure the goal:** ladder weekly, bodyweight Sunday, tests W1/W4/W8 — all in Supabase. If the number isn't in the log, the session didn't count.
 
 ## Blocks
