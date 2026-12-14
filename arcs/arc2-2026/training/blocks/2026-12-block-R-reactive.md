@@ -58,7 +58,7 @@ The week now has the permanent shape in `principle-training-rhythm` (decided Dec
 | | W5 · Dec 6–12 | W6 · Dec 13–19 | W7 · Dec 20–26 | W8 · Dec 27 – Jan 2 |
 |---|---|---|---|---|
 | **Rep range** | 8s | 6s | 4s | light + **RETEST** |
-| **Sun 2a squat** | 2×8 @ 300 (beat 295 only if the hip is quiet) · done 2×8 @ 285 | 2×6 @ **300** (+1 if set 2 ≤ RPE 7; was 315) | 2×4 @ 330 | 2×5 @ 275 |
+| **Sun 2a squat** | 2×8 @ 300 (beat 295 only if the hip is quiet) · done 2×8 @ 285 | 2×6 @ **300** (+1 if set 2 ≤ RPE 7; was 315) | 2×4 @ **320** (was 330) + RDL 3×5 @ 215 | 2×5 @ 275 |
 | **Mon bench / pull-up** | record 8s per rule → 2 back-offs | record 6s per rule | record 4s per rule | record 8s per rule (no light week for upper; back off only if it feels heavy) |
 | **Tue 2b approach jumps** | **10** (re-entry) | 12 | 15 | 6 + ladder retest |
 | **Tue 3a depth jump** | **18" 3×4** (re-entry, Block P dose) | box test 18→24", 4×3 | best box + 3-step run-in 4×3 | 18" 2×3 |
