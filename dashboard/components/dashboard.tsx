@@ -44,7 +44,7 @@ export function Dashboard({ data }: { data: DashboardData }) {
   const view = useMemo(() => liftView(data.sets, lift, period, data.today), [data.sets, lift, period, data.today]);
   const weeks = useMemo(() => weeklyTonnage(data.sets, data.today), [data.sets, data.today]);
   const pinned = data.lifts.filter((item) =>
-    ["back-squat", "power-clean", "clean-and-jerk", "power-snatch"].includes(item.key),
+    ["back-squat", "front-squat", "power-clean", "clean-and-jerk", "power-snatch", "ohp"].includes(item.key),
   );
   const others = data.lifts.filter((item) => !pinned.some((itemPinned) => itemPinned.key === item.key));
   const hint = PERIODS.find((item) => item.id === period)?.hint ?? "";

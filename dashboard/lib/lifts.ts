@@ -17,6 +17,8 @@ export const PINNED_LIFTS: LiftMeta[] = [
   { key: "power-clean", label: "Power Clean", goalLb: 225 },
   { key: "clean-and-jerk", label: "Clean & Jerk", goalLb: 225 },
   { key: "power-snatch", label: "Power Snatch", goalLb: null },
+  { key: "front-squat", label: "Front Squat", goalLb: null },
+  { key: "ohp", label: "BB OHP", goalLb: null },
 ];
 
 const GOAL_LB = new Map(PINNED_LIFTS.map((lift) => [lift.key, lift.goalLb]));
@@ -41,6 +43,16 @@ export function canonicalLift(name: string): { key: string; label: string } {
     return { key: "clean-and-jerk", label: "Clean & Jerk" };
   }
   if (normalized === "power snatch") return { key: "power-snatch", label: "Power Snatch" };
+  if (normalized === "front squat") return { key: "front-squat", label: "Front Squat" };
+  if (
+    normalized === "overhead press" ||
+    normalized === "strict press" ||
+    normalized === "barbell overhead press" ||
+    normalized === "bb ohp" ||
+    normalized === "ohp"
+  ) {
+    return { key: "ohp", label: "BB OHP" };
+  }
   return { key: `x:${normalized}`, label: name.trim() };
 }
 

@@ -41,7 +41,11 @@ describe("lift names", () => {
     assert.equal(canonicalLift("Power Snatch").key, "power-snatch");
     assert.equal(canonicalLift("Hang Power Snatch").key, "x:hang power snatch");
     assert.equal(canonicalLift("Back Squat").key, "back-squat");
-    assert.equal(canonicalLift("Front Squat").key, "x:front squat");
+    assert.equal(canonicalLift("Front Squat").key, "front-squat");
+    assert.equal(canonicalLift("Paused Front Squat").key, "x:paused front squat");
+    assert.equal(canonicalLift("Overhead Press").key, "ohp");
+    assert.equal(canonicalLift("Strict Press").key, "ohp");
+    assert.equal(canonicalLift("Strict Press").label, "BB OHP");
   });
 });
 
